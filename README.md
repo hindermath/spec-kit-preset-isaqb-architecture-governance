@@ -1,32 +1,34 @@
-# iSAQB Architecture Governance Preset
+# iSAQB Architecture Governance
 
 <!-- current-package: 0.2.6 -->
 
-Paketkennung: **v0.2.6**. [Vorbereitung und Veröffentlichungsgrenze](docs/release-0.2.6-validation.md). Die Release-Seite und der externe Archivnachweis belegen die Veröffentlichung, nicht dieser Vorbereitungsstand. Frühere Versionsnachweise unten bleiben historisch.
+[Anleitung auf Deutsch](docs/user-guide.md) · [English overview](README.EN.md) · [English guide](docs/user-guide.EN.md)
 
-<span lang="en">Package identity: v0.2.6. The release page and external archive evidence prove publication, not this preparation snapshot. Earlier version records below remain historical.</span>
+Mache ein Qualitätsziel anhand einer konkreten Situation prüfbar.
 
-[Release-Abschluss und Verbesserungsprofil / Publication closeout and improvement profile](docs/release-0.2.4-validation.md).
+<a id="preset-start"></a>
 
-Der unten verlinkte Basispaket-Nachweis bleibt historisch; dieses Paket nimmt die Quellenkorrekturen als neue Version auf.
+## Einstieg / Getting started
 
-<span lang="en">The linked base-package evidence remains historical; this package includes the source corrections as a new version.</span>
+**v0.2.6** · Spec Kit `>=0.8.0` · Priorität / Priority **30**
 
-**Leserpfad / Reader path:** [Deutsch: Einstieg, Begriffe und Fehlerhilfe](docs/user-guide.md) · [English: start, terms and troubleshooting](docs/user-guide.EN.md).
+1. Öffne den Hauptordner deines Spec-Kit-Projekts mit `.specify`. Prüfe den Pfad mit `Get-Location` in PowerShell 7 oder `pwd` in Bash.
+2. Prüfe mit `specify preset list`, was bereits installiert ist. Wenn das Preset aufgelistet ist, vergleiche die Ausgabe von `specify preset info isaqb-architecture-governance` mit der [Paketbeschreibung](preset.yml).
+3. Fehlt das Preset, prüfe die Voraussetzungen und das freigegebene Archiv vor der [Installation](#preset-install). Ist es vorhanden, beginne mit dem [Beispiel](docs/user-guide.md#example).
 
-Historisches Basispaket **v0.2.4**. Der [Release-Stand](https://github.com/hindermath/spec-kit-preset-isaqb-architecture-governance/releases) wird getrennt geprüft; ein Commit auf main ist noch keine Veröffentlichung oder Installation.
+[Veröffentlichung](https://github.com/hindermath/spec-kit-preset-isaqb-architecture-governance/releases/tag/v0.2.6) · [Versionshinweise v0.2.6](docs/release-0.2.6-validation.md) · [Früherer Nachweis v0.2.4](docs/release-0.2.4-validation.md)
 
-*Historical base package v0.2.4. The release page records actual publication separately; a main-branch commit is not publication or installation.*
+**English**
 
+Turn a quality goal into a situation you can test. Start in the project folder containing `.specify`. Check `specify preset list` before installing. [Follow the English instructions](README.EN.md) or [try the example](docs/user-guide.EN.md#example).
 
-Patch **0.2.4** liefert die verbesserte zweisprachige Einstiegs- und
-Kompositionsdokumentation. Verhalten und Berechtigungsgrenzen bleiben erhalten.
-[Release-Nachweis / Release record](docs/release-0.2.4-validation.md).
+## Technische Referenz / Technical reference
 
-*Patch 0.2.4 packages the improved bilingual getting-started and composition
-guide. Behavior and authority boundaries remain unchanged.*
+Versionsangaben zu früheren Änderungen gelten für den jeweils genannten Stand. Das Paket und die installierte Version können voneinander abweichen.
 
-Version: `0.2.5`
+Earlier changes apply to the versions named there. Your installation may differ from this package.
+
+Version: `0.2.6`
 Status: Veröffentlichung über die Release-Seite prüfen / verify publication on the release page
 Priority: `30`
 Requires: Spec-Kit `>=0.8.0` (uses the `wrap` and `append` composition
@@ -166,6 +168,8 @@ preset's source repository. The single-line commands need no shell-specific
 continuation in Bash or PowerShell. Replace the development path placeholder
 below with your actual checkout path.*
 
+<a id="preset-install"></a>
+
 ### Veröffentlichter Tag / Published Tag
 
 ```bash
@@ -181,6 +185,10 @@ specify preset info isaqb-architecture-governance
 ```
 
 ### Empfohlene Kombination / Recommended Composition
+
+Diese Auswahl zeigt ein Beispiel. Prüfe die für dein Projekt festgelegten Presets.
+
+This is an example selection. Check the presets chosen for your project.
 
 | Priority | Preset |
 |---:|---|
