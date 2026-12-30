@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "presetId": "isaqb-architecture-governance",
+  "packageVersion": "0.2.7",
+  "historicalPublicationVersion": "0.2.4",
+  "candidate_status": "Prepared",
+  "release_status": "NotEstablishedAtPreparation",
+  "sourceCommit": "77fe499e2644a36499be2d258f94607e2d8df90a",
+  "previousReleaseVersion": "0.2.6",
+  "externalPublicationEvidence": "https://github.com/hindermath/spec-kit-preset-isaqb-architecture-governance/releases/tag/v0.2.7",
+  "runtimeChanged": false,
+  "generatorSchemaChanged": false,
+  "changeKind": "DocumentationPatch",
+  "authorizationReference": "Maintainer request for coordinated patch PRs and MergeAndSync. Publication is separate.",
+  "preparedAt": "2026-12-30T18:13:01.925265+00:00",
+  "commandsChanged": false,
+  "authorizationScope": "MergeAndSync"
+}

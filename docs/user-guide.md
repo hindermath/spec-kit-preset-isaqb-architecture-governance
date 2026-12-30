@@ -1,10 +1,10 @@
 # iSAQB Architecture Governance – Anleitung
 
-<!-- current-package: 0.2.6 -->
+<!-- current-package: 0.2.7 -->
 
 [English](user-guide.EN.md) · [Technische Referenz](../README.md)
 
-**v0.2.6** · [Veröffentlichung](https://github.com/hindermath/spec-kit-preset-isaqb-architecture-governance/releases/tag/v0.2.6) · [Versionshinweise v0.2.6](release-0.2.6-validation.md) · [Früherer Nachweis v0.2.4](release-0.2.4-validation.md)
+**v0.2.7** · [Veröffentlichung](https://github.com/hindermath/spec-kit-preset-isaqb-architecture-governance/releases) · [Versionshinweise v0.2.7](release-0.2.7-validation.md) · [Früherer Nachweis v0.2.4](release-0.2.4-validation.md)
 
 [Start](#start) · [Beispiel](#example) · [Begriffe](#terms) · [Rollen](#routing) · [Fehlerhilfe](#help) · [Quellen](#references)
 
@@ -27,7 +27,7 @@ specify preset info isaqb-architecture-governance
 specify preset resolve runtime-view-template
 ~~~
 
-`info` soll `isaqb-architecture-governance` in Version v0.2.6 zeigen. `resolve` zeigt, aus welcher Quelle die Vorlage stammt. Prüfe diese Quelle vor der Nutzung. Bei Abweichungen kläre zuerst das Projektprofil.
+`info` soll `isaqb-architecture-governance` in Version v0.2.7 zeigen. `resolve` zeigt, aus welcher Quelle die Vorlage stammt. Prüfe diese Quelle vor der Nutzung. Bei Abweichungen kläre zuerst das Projektprofil.
 
 <a id="example"></a>
 
