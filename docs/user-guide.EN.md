@@ -1,53 +1,53 @@
-# User guide: isaqb-architecture-governance
+# iSAQB Architecture Governance – User guide
 
 <!-- current-package: 0.2.6 -->
 
-Package identity: **v0.2.6**. [Preparation and publication boundary](release-0.2.6-validation.md). The release page, not this preparation snapshot, proves publication and the external archive hash. Earlier version records below remain historical.
+[Deutsch](user-guide.md) · [English overview](../README.EN.md) · [Technical reference](../README.md)
 
-[Release-Abschluss und Verbesserungsprofil / Publication closeout and improvement profile](release-0.2.4-validation.md).
+**v0.2.6** · [Release](https://github.com/hindermath/spec-kit-preset-isaqb-architecture-governance/releases/tag/v0.2.6) · [Version notes v0.2.6](release-0.2.6-validation.md) · [Earlier record v0.2.4](release-0.2.4-validation.md)
 
-The linked base-package evidence remains historical; this package includes the source corrections as a new version.
-
-[Deutsch](user-guide.md) · [Preset reference](../README.md)
-
-Historical base package **v0.2.4**. Verify the actually published version on the [release page](https://github.com/hindermath/spec-kit-preset-isaqb-architecture-governance/releases). This guide grants no merge, release or project authority.
-
-Contents: [Start](#start) · [Example](#example) · [Terms](#terms) · [Routing](#routing) · [Troubleshooting](#help) · [References](#references)
+[Start](#start) · [Example](#example) · [Terms](#terms) · [Roles](#routing) · [Troubleshooting](#help) · [Sources](#references)
 
 <a id="start"></a>
 
-## Start and audience
+## First steps
 
-Explain system structure and architecture decisions with a few suitable templates.
+Turn a quality goal into a situation you can test.
 
-For apprentices in all four IHK IT occupations: IT specialists (application development, systems integration, data/process analysis, digital networking), IT systems electronics technicians, digitalisation management specialists and IT systems management specialists. Also for developers without specialist governance knowledge. You do not need to edit hashes or invent model IDs to ask for the next step. Ask the maintainer to check technical bindings.
+For first-year apprentices and above in all four IHK IT occupations. No Spec Kit experience is needed. A preset adds templates or rules to your project.
 
-Use an already initialized Spec Kit target repository. Read the prerequisites and installation instructions in the preset reference first; replace example paths. A template is a starter, not completed evidence. Installation adds instructions and files; it does not start a feature or grant approval.
+For IT specialists (application development, systems integration, data and process analysis, digital networking), IT systems electronics technicians, IT systems management trainees and digitalisation management trainees.
 
-Input: Name asynchronous processing, existing architecture files and affected quality goals.
+Open the root of your initialized Spec Kit project, the folder containing `.specify`. Check the path with `Get-Location` in PowerShell 7 or `pwd` in Bash.
 
-<a id="example"></a>
-
-## One complete example
-
-1. Describe the bounded task and existing files. Do not silently widen scope.
-2. Use the following example in the agent chat. It is a prompt, not a shell command:
-
-~~~text
-For asynchronous jobs use runtime-view-template, quality-scenarios-template and architecture-decision-template. Reuse existing docs/architecture files and plan failure-case tasks.
-~~~
-
-3. Runtime view, quality scenarios and the decision explain order, failures and alternatives. The agent does not deterministically select starters from a feature name.
-4. Check the result and recorded next action. Changes, repair, feature execution and delivery each need their applicable authority. A passing technical check is not human acceptance.
-
-Read-only installation check in the initialized target repository:
+Check the installation with these two terminal commands first. If the preset is missing, see [installation](../README.EN.md).
 
 ~~~text
 specify preset info isaqb-architecture-governance
 specify preset resolve runtime-view-template
 ~~~
 
-Resolve reports the selected template source; it does not fill in or execute that template.
+Expect `info` to show `isaqb-architecture-governance` at v0.2.6. `resolve` shows which source provides the template. Check that source before use. If it differs, check the project profile first.
+
+<a id="example"></a>
+
+## Worked example
+
+“Fast” is too vague for a queue. For example, agree that at ten jobs per minute each job should receive a response within two seconds. Record the target and the measurement separately.
+
+Name asynchronous processing, existing architecture files and affected quality goals.
+
+Example for your AI assistant chat. Replace sample paths and use only approved data.
+
+~~~text
+For asynchronous jobs use runtime-view-template, quality-scenarios-template and architecture-decision-template. Reuse existing docs/architecture files and plan failure-case tasks.
+~~~
+
+**Check the result**
+
+Runtime view, quality scenarios and the decision explain order, failures and alternatives. The agent does not deterministically select starters from a feature name.
+
+Discuss open questions. Get the required approval before making changes or delivering work.
 
 <a id="terms"></a>
 
@@ -57,37 +57,35 @@ Resolve reports the selected template source; it does not fill in or execute tha
 - **CPSA-F:** Software-architecture fundamentals from the iSAQB curriculum; the preset is not an examination or certification.
 - **ADR:** Architecture Decision Record: decision, alternatives and consequences.
 
-Where the existing contract uses these values: Applicable means relevant, not passed; N/A needs a reason; Open needs the recorded next action and responsible person. This explanation adds no fields to existing schemas. Keep genuine historical evidence; never edit a hash or approval just to make a check pass.
+A checksum (hash) helps you detect changes to a file. Keep the original evidence. Where used, `Applicable` means relevant, `N/A` needs a reason and `Open` means unresolved. Record who will follow up and what they should do.
 
 <a id="routing"></a>
 
-## Stable routing and explicit actions
+## Commands and roles
 
-| Command | Declared role |
+A role describes the type of task. The table shows the assignments in [model-routing.json](../model-routing.json).
+
+| Command | Role |
 |---|---|
 | `speckit.specify` | `frontier-reasoning` |
 | `speckit.plan` | `frontier-reasoning` |
 | `speckit.tasks` | `frontier-reasoning` |
 
-Roles describe tasks, not a model name or quality guarantee. Read the actual model-routing.json contract; generic examples such as coding-review do not override a stronger command requirement. The existing autonomous runner retains the strongest overlapping role, independently of installation priority. Merely installing a role contract does not switch a live chat or configure personal profiles.
-
-A model-free script check and an agent assessment are different activities. Model calls, including model-access preflights, can consume quota even when they are read-only. No probe or provider switch is authorized by this documentation. No new dynamic-routing implementation is included.
-
-Package version, schema version and historical field test are different facts. Earlier acceptance applies only to its recorded scope and source state.
+Installation leaves the model unchanged. Where roles overlap, the autonomous workflow uses the strongest required role. Priority orders templates. Even an access check can use quota and needs separate approval.
 
 <a id="help"></a>
 
-## Troubleshooting and safe next action
+## Troubleshooting
 
 If a starter is missing, check its registered manifest name. Evidence must explain the specific case; do not duplicate suitable existing documents.
 
-If a command or template is missing, inspect preset info and the manifest below. Check the documented minimum tools and enabled installation. Resolve ambiguity with the maintainer; do not change policy, disable validators or claim an unperformed test. A safety blocker remains a blocker.
+If a command is missing, compare the installed version with the package details. Ask your mentor if unsure. Keep the checks enabled.
 
-This language/accessibility pass targets CEFR B2 and applicable WCAG 2.2 AA. Static tests do not certify that target. Screen-reader, Braille and representative-user tests not actually performed remain unverified.
+The goals are clear language at CEFR B2 and the applicable WCAG 2.2 AA criteria. Check keyboard navigation and screen reader output. List any tests you could not perform.
 
 <a id="references"></a>
 
-## Templates and deeper reference
+## Sources and templates
 
 - [`architecture-vision-template`](../templates/architecture-vision-template.md)
 - [`context-view-template`](../templates/context-view-template.md)
