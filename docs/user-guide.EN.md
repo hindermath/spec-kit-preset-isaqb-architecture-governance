@@ -1,10 +1,10 @@
 # iSAQB Architecture Governance – User guide
 
-<!-- current-package: 0.2.6 -->
+<!-- current-package: 0.2.7 -->
 
 [Deutsch](user-guide.md) · [English overview](../README.EN.md) · [Technical reference](../README.md)
 
-**v0.2.6** · [Release](https://github.com/hindermath/spec-kit-preset-isaqb-architecture-governance/releases/tag/v0.2.6) · [Version notes v0.2.6](release-0.2.6-validation.md) · [Earlier record v0.2.4](release-0.2.4-validation.md)
+**v0.2.7** · [Release](https://github.com/hindermath/spec-kit-preset-isaqb-architecture-governance/releases) · [Version notes v0.2.7](release-0.2.7-validation.md) · [Earlier record v0.2.4](release-0.2.4-validation.md)
 
 [Start](#start) · [Example](#example) · [Terms](#terms) · [Roles](#routing) · [Troubleshooting](#help) · [Sources](#references)
 
@@ -27,7 +27,7 @@ specify preset info isaqb-architecture-governance
 specify preset resolve runtime-view-template
 ~~~
 
-Expect `info` to show `isaqb-architecture-governance` at v0.2.6. `resolve` shows which source provides the template. Check that source before use. If it differs, check the project profile first.
+Expect `info` to show `isaqb-architecture-governance` at v0.2.7. `resolve` shows which source provides the template. Check that source before use. If it differs, check the project profile first.
 
 <a id="example"></a>
 
