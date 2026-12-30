@@ -643,3 +643,19 @@ reviews, remote or provider actions; decisions remain project-specific evidence.
 ## Lizenz / License
 
 MIT. Siehe / See [LICENSE](LICENSE).
+
+## Einsatz und Feldtests / Practical use and field testing
+
+- **Praktischer Einsatz** — [Show-CommandTui400][practice-1] und [absdd-image-sandbox][practice-2] führen v0.2.6 als aktiviert.
+- **Feldtest** — [Szenario A][practice-field] (`Partial`) mit C# auf macOS 27.2, .NET SDK 11.0.100, `LocalImplementation`. Der Bericht nennt Architekturprüfungen für einzelne Features.
+- **Kontinuierliche Verbesserung** — Die Review-Zahlen lassen die Qualitätsszenarien offen. Künftig sollte ein Szenario mit messbarem Ergebnis belegt werden.
+- **Aussagegrenzen** — Die Register belegen die Installation. Szenario A nennt keine getestete Preset-Version. Die iSAQB-spezifische Wirkung wurde nicht separat geprüft.
+
+- **Practical use** — [Show-CommandTui400][practice-1] and [absdd-image-sandbox][practice-2] list v0.2.6 as enabled.
+- **Field testing** — [Scenario A][practice-field] (`Partial`) with C# on macOS 27.2, .NET SDK 11.0.100, `LocalImplementation`. The record includes feature-level architecture reviews.
+- **Continuous improvement** — Review counts leave quality scenarios unclear. A follow-up should record one scenario with a measurable outcome.
+- **Evidence boundaries** — The registries establish installation. Scenario A does not identify the tested preset version. The iSAQB-specific behavior was not evaluated separately.
+
+[practice-1]: https://github.com/hindermath/Show-CommandTui400/blob/23ea9610ebe285dbbf437d86482b57db2714759b/.specify/presets/.registry
+[practice-2]: https://github.com/hindermath/absdd-image-sandbox/blob/6b9d216d52f3e45bab8395c3b4827d6807e79c5e/.specify/presets/.registry
+[practice-field]: https://github.com/hindermath/home-baseline/blob/13e2a2aea8d8a602f99ba8fcbbebb72129aa4f6b/docs/runbooks/preset-e2e/evidence/scenario-a-mac-b-csharp.md#evidence-scoped-reviews
